@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 /** GitHub Pages project path. Use "" for a user/org site (username.github.io). */
-const repo = "/ajc-dev_next-ssg";
+const repo = "/next-static-site";
 const isProd = process.env.NODE_ENV === "production";
 
 const nextConfig: NextConfig = {
